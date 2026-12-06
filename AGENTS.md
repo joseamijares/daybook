@@ -103,6 +103,10 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 <!-- END:nextjs-agent-rules -->
 
+## Code comments
+
+Comments say why, nothing else: an invariant, a security or data constraint, a workaround with its ticket. No history (dates, "this used to…", who found it), no restated code, no commented-out code, no `TODO` without a ticket. Trim the comments of files you touch; never edit applied migrations for comments. Rules: playbook `standards/code-comments.md`.
+
 ## Team memory
 
 Memory bank: `proj-daybook`. Use it through the `jamak-memory` MCP server, passing it as `bank_id`. Rules: playbook `standards/memory.md`.
