@@ -111,8 +111,8 @@ Comments say why, nothing else: an invariant, a security or data constraint, a w
 
 Memory bank: `proj-daybook`. Use it through the `jamak-memory` MCP server, passing it as `bank_id`. Rules: playbook `standards/memory.md`.
 
-- Before starting a task, recall from this bank and from your own `dev-<id>` bank (`list_banks` shows yours).
-- Before an architecture or tooling decision, reflect on `jamak-playbook` and recall from `jamak-org`.
+- Before starting a task, recall from this bank. Use your own `dev-<id>` bank only when you need a personal preference.
+- Before an architecture or tooling decision, read the playbook file that covers it (the playbook's `docs/README.md` maps them; `recall` on `jamak-playbook` only to find the file) and recall from `jamak-org`.
 - When you learn something a new teammate would need in 3 months (a decision, gotcha, convention, how-to, client fact), retain it to this bank with one `type:` tag.
 - Files beat memory: this `AGENTS.md`, `docs/decisions/` and the playbook win over anything recalled.
 - Never store secrets, credentials or customers' personal data.
